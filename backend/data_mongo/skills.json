@@ -1,0 +1,297 @@
+[
+  {
+    "_id": "skill_react_web",
+    "title": "Full-Stack Web Development with React & Node",
+    "category": "Technology",
+    "tutor_id": "student_alex",
+    "tutor_name": "Alex Rivera",
+    "tutor_avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+    "tutor_university": "Stanford University",
+    "level": "Intermediate",
+    "duration_hours": 1,
+    "credit_cost": 1,
+    "description": "Learn component architecture, hooks, state management, REST API integration, and deployment with clean hands-on coding.",
+    "prerequisites": "Basic understanding of HTML, CSS and JavaScript.",
+    "syllabus": [
+      "React 18 fundamentals & component lifecycle",
+      "State management with useState and useContext",
+      "Connecting React with backend REST APIs",
+      "Building and deploying a portfolio project"
+    ],
+    "availability": [
+      "Monday 4-6 PM",
+      "Wednesday 5-7 PM",
+      "Saturday 10 AM-1 PM"
+    ],
+    "status": "approved",
+    "rating": 4.9,
+    "students_taught": 14,
+    "created_at": "2026-11-21T10:14:53.246715",
+    "updated_at": "2026-11-26T10:14:53.388955"
+  },
+  {
+    "_id": "skill_figma_design",
+    "title": "Modern UI/UX Design & Prototyping in Figma",
+    "category": "Design",
+    "tutor_id": "student_priya",
+    "tutor_name": "Priya Sharma",
+    "tutor_avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80",
+    "tutor_university": "UC Berkeley",
+    "level": "Beginner to Advanced",
+    "duration_hours": 1,
+    "credit_cost": 1,
+    "description": "Master auto-layout, design tokens, responsive components, interactive micro-animations, and client-ready design handoffs.",
+    "prerequisites": "Free Figma account installed.",
+    "syllabus": [
+      "Design principles: visual hierarchy, typography, colors",
+      "Auto Layout 5.0 and responsive wireframing",
+      "Component systems and variant architecture",
+      "Interactive prototyping and micro-interactions"
+    ],
+    "availability": [
+      "Tuesday 3-5 PM",
+      "Thursday 4-6 PM",
+      "Sunday 2-5 PM"
+    ],
+    "status": "approved",
+    "rating": 5.0,
+    "students_taught": 20,
+    "created_at": "2026-11-21T10:14:53.246715",
+    "updated_at": "2026-11-26T15:31:10.534295"
+  },
+  {
+    "_id": "skill_python_ml",
+    "title": "Practical Machine Learning with Python & Scikit-Learn",
+    "category": "Data Science",
+    "tutor_id": "student_marcus",
+    "tutor_name": "Marcus Chen",
+    "tutor_avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+    "tutor_university": "MIT",
+    "level": "Intermediate",
+    "duration_hours": 1,
+    "credit_cost": 1,
+    "description": "Understand core machine learning pipelines: data cleaning with Pandas, feature engineering, classification, regression, and model evaluation.",
+    "prerequisites": "Basic Python syntax.",
+    "syllabus": [
+      "Data manipulation with Pandas and NumPy",
+      "Exploratory Data Analysis and data visualization",
+      "Supervised learning: Random Forests, SVMs, Logistic Regression",
+      "Model validation metrics: ROC-AUC, precision, recall"
+    ],
+    "availability": [
+      "Friday 2-5 PM",
+      "Saturday 1-4 PM"
+    ],
+    "status": "approved",
+    "rating": 4.88,
+    "students_taught": 22,
+    "created_at": "2026-11-22T10:14:53.246715",
+    "updated_at": "2026-11-26T10:14:53.426414"
+  },
+  {
+    "_id": "skill_spanish_conversation",
+    "title": "Conversational Spanish & Accent Reduction for Beginners",
+    "category": "Languages",
+    "tutor_id": "student_sophia",
+    "tutor_name": "Sophia Taylor",
+    "tutor_avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
+    "tutor_university": "Columbia University",
+    "level": "Beginner",
+    "duration_hours": 1,
+    "credit_cost": 1,
+    "description": "Practical speaking sessions focusing on natural dialogue, everyday vocabulary, travel scenarios, and native pronunciation drills.",
+    "prerequisites": "No previous Spanish experience required.",
+    "syllabus": [
+      "Essential greetings, self-introduction, and questions",
+      "Pronunciation secrets: rolling R's and clear vowel sounds",
+      "Everyday scenarios: ordering food, asking directions, social chat",
+      "Common idioms and cultural etiquette"
+    ],
+    "availability": [
+      "Monday 6-8 PM",
+      "Thursday 6-8 PM",
+      "Saturday 11 AM-1 PM"
+    ],
+    "status": "approved",
+    "rating": 4.95,
+    "students_taught": 15,
+    "created_at": "2026-11-22T10:14:53.246715",
+    "updated_at": "2026-11-26T10:14:53.521828"
+  },
+  {
+    "_id": "skill_public_speaking",
+    "title": "Public Speaking, Pitch Decks & Executive Presence",
+    "category": "Business & Communication",
+    "tutor_id": "student_david",
+    "tutor_name": "David Kim",
+    "tutor_avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&auto=format&fit=crop&q=80",
+    "tutor_university": "NYU Stern",
+    "level": "All Levels",
+    "duration_hours": 1,
+    "credit_cost": 1,
+    "description": "Overcome speech anxiety, structure compelling stories, use vocal variety, and deliver pitches that win competitions and buy-in.",
+    "prerequisites": "A short 1-minute topic idea you want to speak about.",
+    "syllabus": [
+      "The 3-act storytelling structure for presentations",
+      "Body language, stage control, and eye contact",
+      "Vocal dynamics: pacing, pauses, and projection",
+      "Live mock pitch practice and instant critique"
+    ],
+    "availability": [
+      "Wednesday 4-6 PM",
+      "Sunday 1-3 PM"
+    ],
+    "status": "approved",
+    "rating": 4.9,
+    "students_taught": 11,
+    "created_at": "2026-11-23T10:14:53.246715",
+    "updated_at": "2026-11-26T10:14:53.560294"
+  },
+  {
+    "_id": "skill_financial_literacy",
+    "title": "Financial Literacy, Budgeting & Student Investing",
+    "category": "Finance",
+    "tutor_id": "student_david",
+    "tutor_name": "David Kim",
+    "tutor_avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&auto=format&fit=crop&q=80",
+    "tutor_university": "NYU Stern",
+    "level": "Beginner",
+    "duration_hours": 1,
+    "credit_cost": 1,
+    "description": "Demystify credit scores, student loan management, high-yield savings accounts, index fund investing, and personal budgeting templates.",
+    "prerequisites": "None.",
+    "syllabus": [
+      "Budgeting frameworks: 50/30/20 rule and expense tracking",
+      "Building and maintaining a 750+ credit score",
+      "Roth IRA vs Traditional 401(k) and low-cost index funds",
+      "Common student financial pitfalls to avoid"
+    ],
+    "availability": [
+      "Tuesday 5-7 PM",
+      "Thursday 5-7 PM"
+    ],
+    "status": "approved",
+    "rating": 4.92,
+    "students_taught": 9,
+    "created_at": "2026-11-23T10:14:53.246715",
+    "updated_at": "2026-11-26T10:14:53.580469"
+  },
+  {
+    "_id": "skill_photography_lightroom",
+    "title": "Digital Photography & Lightroom Color Grading",
+    "category": "Creative Arts",
+    "tutor_id": "student_priya",
+    "tutor_name": "Priya Sharma",
+    "tutor_avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80",
+    "tutor_university": "UC Berkeley",
+    "level": "Beginner",
+    "duration_hours": 1,
+    "credit_cost": 1,
+    "description": "Learn manual camera exposure (aperture, shutter speed, ISO), composition techniques, and professional color grading in Adobe Lightroom.",
+    "prerequisites": "Smartphone camera or DSLR/Mirrorless camera.",
+    "syllabus": [
+      "The exposure triangle simplified",
+      "Framing: Rule of thirds, leading lines, framing",
+      "Lightroom editing: Tone curves, HSL sliders, masking",
+      "Developing a consistent aesthetic preset"
+    ],
+    "availability": [
+      "Sunday 10 AM-12 PM",
+      "Wednesday 6-8 PM"
+    ],
+    "status": "approved",
+    "rating": 5.0,
+    "students_taught": 8,
+    "created_at": "2026-11-24T10:14:53.246715",
+    "updated_at": "2026-11-26T10:14:53.607841"
+  },
+  {
+    "_id": "skill_dsa_prep",
+    "title": "Data Structures & Algorithms Tech Interview Prep",
+    "category": "Technology",
+    "tutor_id": "student_alex",
+    "tutor_name": "Alex Rivera",
+    "tutor_avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+    "tutor_university": "Stanford University",
+    "level": "Advanced",
+    "duration_hours": 1,
+    "credit_cost": 1,
+    "description": "Master two-pointer patterns, sliding window, binary search, tree traversals, and dynamic programming patterns for tech interviews.",
+    "prerequisites": "Proficiency in one programming language (Python, C++, Java, JS).",
+    "syllabus": [
+      "Time & space complexity analysis (Big O)",
+      "Arrays & Hash Tables: Two-pointer and sliding window",
+      "Trees & Graphs: BFS, DFS, and topological sort",
+      "Live mock coding session with LeetCode medium questions"
+    ],
+    "availability": [
+      "Thursday 4-6 PM",
+      "Saturday 2-4 PM"
+    ],
+    "status": "approved",
+    "rating": 4.92,
+    "students_taught": 12,
+    "created_at": "2026-11-24T10:14:53.246715",
+    "updated_at": "2026-11-26T10:14:53.634544"
+  },
+  {
+    "_id": "skill_solidity_blockchain",
+    "title": "Smart Contracts & Decentralized Apps with Solidity",
+    "category": "Technology",
+    "tutor_id": "student_marcus",
+    "tutor_name": "Marcus Chen",
+    "tutor_avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+    "tutor_university": "MIT",
+    "level": "Intermediate",
+    "duration_hours": 1,
+    "credit_cost": 1,
+    "description": "Learn Solidity syntax, ERC-20 token creation, gas optimization, security patterns, and testing with Hardhat.",
+    "prerequisites": "Knowledge of object-oriented programming.",
+    "syllabus": [
+      "EVM fundamentals and gas mechanics",
+      "Solidity types, modifiers, and inheritance",
+      "Deploying smart contracts to testnets",
+      "Security auditing best practices"
+    ],
+    "availability": [
+      "Monday 5-7 PM",
+      "Friday 3-5 PM"
+    ],
+    "status": "approved",
+    "rating": 0,
+    "students_taught": 0,
+    "created_at": "2026-11-25T10:14:53.246715",
+    "updated_at": "2026-11-26T10:29:57.017806",
+    "admin_feedback": "Curriculum validated by Academic Board."
+  },
+  {
+    "_id": "skill_creative_screenwriting",
+    "title": "Creative Screenwriting & Visual Storytelling",
+    "category": "Creative Arts",
+    "tutor_id": "student_sophia",
+    "tutor_name": "Sophia Taylor",
+    "tutor_avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
+    "tutor_university": "Columbia University",
+    "level": "Beginner",
+    "duration_hours": 1,
+    "credit_cost": 1,
+    "description": "From logline to final draft: character arcs, dialogue rhythm, scene beats, and standard screenplay formatting.",
+    "prerequisites": "Passion for stories and movies.",
+    "syllabus": [
+      "Logline and theme construction",
+      "Character archetypes and emotional stakes",
+      "Scene economy and natural dialogue",
+      "Pitching your screenplay treatment"
+    ],
+    "availability": [
+      "Tuesday 4-6 PM",
+      "Thursday 4-6 PM"
+    ],
+    "status": "approved",
+    "rating": 0,
+    "students_taught": 0,
+    "created_at": "2026-11-25T10:14:53.246715",
+    "updated_at": "2026-11-26T15:31:10.624145",
+    "admin_feedback": "Curriculum validated by Academic Board."
+  }
+]

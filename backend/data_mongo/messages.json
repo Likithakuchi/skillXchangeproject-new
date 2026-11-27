@@ -1,0 +1,42 @@
+[
+  {
+    "_id": "msg_01",
+    "sender_id": "student_priya",
+    "sender_name": "Priya Sharma",
+    "receiver_id": "student_alex",
+    "message": "Hi Alex! Really looking forward to our React session tomorrow. Should I have Node installed in advance?",
+    "read": true,
+    "created_at": "2026-11-23T10:14:53.246715",
+    "updated_at": "2026-11-26T10:14:53.938125"
+  },
+  {
+    "_id": "msg_02",
+    "sender_id": "student_alex",
+    "sender_name": "Alex Rivera",
+    "receiver_id": "student_priya",
+    "message": "Hey Priya! Yes, Node 18+ and VS Code would be awesome. I will prepare a sample repo for us!",
+    "read": true,
+    "created_at": "2026-11-23T10:14:53.246715",
+    "updated_at": "2026-11-26T10:14:53.952410"
+  },
+  {
+    "_id": "msg_03",
+    "sender_id": "student_priya",
+    "sender_name": "Priya Sharma",
+    "receiver_id": "student_alex",
+    "message": "Thank you so much for the session! The certificate just arrived on my dashboard.",
+    "read": true,
+    "created_at": "2026-11-25T10:14:53.246715",
+    "updated_at": "2026-11-26T10:14:53.954980"
+  },
+  {
+    "_id": "msg_04",
+    "sender_id": "student_sophia",
+    "sender_name": "Sophia Taylor",
+    "receiver_id": "student_alex",
+    "message": "Hello Alex! I booked your React slot for tomorrow at 5 PM. Excited to learn!",
+    "read": false,
+    "created_at": "2026-11-25T10:14:53.246715",
+    "updated_at": "2026-11-26T10:14:53.976066"
+  }
+]

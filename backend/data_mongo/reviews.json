@@ -1,0 +1,24 @@
+[
+  {
+    "_id": "rev_01",
+    "skill_id": "skill_react_web",
+    "tutor_id": "student_alex",
+    "learner_id": "student_priya",
+    "learner_name": "Priya Sharma",
+    "rating": 5,
+    "comment": "Alex is phenomenal! He walked me through React state and how to hook it up to APIs with incredible clarity. Worth every minute!",
+    "created_at": "2026-11-25T10:14:53.246715",
+    "updated_at": "2026-11-26T10:14:53.924722"
+  },
+  {
+    "_id": "rev_02",
+    "skill_id": "skill_figma_design",
+    "tutor_id": "student_priya",
+    "learner_id": "student_alex",
+    "learner_name": "Alex Rivera",
+    "rating": 5,
+    "comment": "Priya made Auto Layout click for me in 10 minutes. Her design system structure helped me organize our web project beautifully.",
+    "created_at": "2026-11-24T10:14:53.246715",
+    "updated_at": "2026-11-26T10:14:53.935897"
+  }
+]

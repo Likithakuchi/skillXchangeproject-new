@@ -1,0 +1,190 @@
+[
+  {
+    "_id": "tx_01",
+    "user_id": "student_alex",
+    "type": "welcome_bonus",
+    "amount": 2,
+    "balance_after": 2,
+    "description": "Welcome bonus starter credits",
+    "created_at": "2026-11-21T10:14:53.246715",
+    "updated_at": "2026-11-26T10:14:53.758495"
+  },
+  {
+    "_id": "tx_02",
+    "user_id": "student_priya",
+    "type": "welcome_bonus",
+    "amount": 2,
+    "balance_after": 2,
+    "description": "Welcome bonus starter credits",
+    "created_at": "2026-11-21T10:14:53.246715",
+    "updated_at": "2026-11-26T10:14:53.775580"
+  },
+  {
+    "_id": "tx_03",
+    "user_id": "student_marcus",
+    "type": "welcome_bonus",
+    "amount": 2,
+    "balance_after": 2,
+    "description": "Welcome bonus starter credits",
+    "created_at": "2026-11-21T10:14:53.246715",
+    "updated_at": "2026-11-26T10:14:53.790307"
+  },
+  {
+    "_id": "tx_04",
+    "user_id": "student_sophia",
+    "type": "welcome_bonus",
+    "amount": 2,
+    "balance_after": 2,
+    "description": "Welcome bonus starter credits",
+    "created_at": "2026-11-21T10:14:53.246715",
+    "updated_at": "2026-11-26T10:14:53.815770"
+  },
+  {
+    "_id": "tx_05",
+    "user_id": "student_david",
+    "type": "welcome_bonus",
+    "amount": 2,
+    "balance_after": 2,
+    "description": "Welcome bonus starter credits",
+    "created_at": "2026-11-21T10:14:53.246715",
+    "updated_at": "2026-11-26T10:14:53.824340"
+  },
+  {
+    "_id": "tx_06",
+    "user_id": "student_alex",
+    "type": "earned_teaching",
+    "amount": 1,
+    "balance_after": 3,
+    "description": "Earned 1 credit teaching React to Priya Sharma",
+    "booking_id": "booking_001",
+    "created_at": "2026-11-25T10:14:53.246715",
+    "updated_at": "2026-11-26T10:14:53.837520"
+  },
+  {
+    "_id": "tx_07",
+    "user_id": "student_priya",
+    "type": "spent_learning",
+    "amount": -1,
+    "balance_after": 1,
+    "description": "Spent 1 credit learning React from Alex Rivera",
+    "booking_id": "booking_001",
+    "created_at": "2026-11-25T10:14:53.246715",
+    "updated_at": "2026-11-26T10:14:53.864711"
+  },
+  {
+    "_id": "tx_08",
+    "user_id": "student_priya",
+    "type": "earned_teaching",
+    "amount": 1,
+    "balance_after": 2,
+    "description": "Earned 1 credit teaching Figma to Alex Rivera",
+    "booking_id": "booking_002",
+    "created_at": "2026-11-24T10:14:53.246715",
+    "updated_at": "2026-11-26T10:14:53.871564"
+  },
+  {
+    "_id": "tx_09",
+    "user_id": "student_alex",
+    "type": "spent_learning",
+    "amount": -1,
+    "balance_after": 2,
+    "description": "Spent 1 credit learning Figma from Priya Sharma",
+    "booking_id": "booking_002",
+    "created_at": "2026-11-24T10:14:53.246715",
+    "updated_at": "2026-11-26T10:14:53.902933"
+  },
+  {
+    "_id": "tx_10",
+    "user_id": "student_marcus",
+    "type": "admin_grant",
+    "amount": 2,
+    "balance_after": 5,
+    "description": "Platform recognition grant: Top Rated STEM Mentor",
+    "created_at": "2026-11-25T10:14:53.246715",
+    "updated_at": "2026-11-26T10:14:53.922614"
+  },
+  {
+    "_id": "tx_432c16c4ecbf",
+    "user_id": "student_eb4961deaf37",
+    "type": "welcome_bonus",
+    "amount": 2,
+    "balance_after": 2,
+    "description": "Welcome bonus: 2 Starter Time Credits to begin learning immediately!",
+    "created_at": "2026-11-26T10:29:56.647708",
+    "updated_at": "2026-11-26T10:29:56.673391"
+  },
+  {
+    "_id": "tx_9a55c42f9296",
+    "user_id": "student_alex",
+    "type": "spent_learning",
+    "amount": -1,
+    "balance_after": 3,
+    "booking_id": "booking_c39f7a774369",
+    "description": "Spent 1 credit to book session: Modern UI/UX Design & Prototyping in Figma",
+    "created_at": "2026-11-26T10:29:56.705082",
+    "updated_at": "2026-11-26T10:29:56.726034"
+  },
+  {
+    "_id": "tx_d9ee1ab4baae",
+    "user_id": "student_priya",
+    "type": "earned_teaching",
+    "amount": 1,
+    "balance_after": 4,
+    "booking_id": "booking_c39f7a774369",
+    "description": "Earned 1 credit teaching Modern UI/UX Design & Prototyping in Figma to Alex Rivera",
+    "created_at": "2026-11-26T10:29:56.808410",
+    "updated_at": "2026-11-26T10:29:56.849529"
+  },
+  {
+    "_id": "tx_f3ebb22e8d57",
+    "user_id": "student_alex",
+    "type": "admin_grant",
+    "amount": 2,
+    "balance_after": 5,
+    "description": "Admin Adjustment: E2E Test Merit Grant",
+    "created_at": "2026-11-26T10:29:57.044239",
+    "updated_at": "2026-11-26T10:29:57.047484"
+  },
+  {
+    "_id": "tx_58f890b6f954",
+    "user_id": "student_e247832deb8f",
+    "type": "welcome_bonus",
+    "amount": 2,
+    "balance_after": 2,
+    "description": "Welcome bonus: 2 Starter Time Credits to begin learning immediately!",
+    "created_at": "2026-11-26T15:31:10.306606",
+    "updated_at": "2026-11-26T15:31:10.367697"
+  },
+  {
+    "_id": "tx_59614b4e9f5e",
+    "user_id": "student_alex",
+    "type": "spent_learning",
+    "amount": -1,
+    "balance_after": 4,
+    "booking_id": "booking_23cb56559b08",
+    "description": "Spent 1 credit to book session: Modern UI/UX Design & Prototyping in Figma",
+    "created_at": "2026-11-26T15:31:10.406367",
+    "updated_at": "2026-11-26T15:31:10.424050"
+  },
+  {
+    "_id": "tx_b99306a5430c",
+    "user_id": "student_priya",
+    "type": "earned_teaching",
+    "amount": 1,
+    "balance_after": 5,
+    "booking_id": "booking_23cb56559b08",
+    "description": "Earned 1 credit teaching Modern UI/UX Design & Prototyping in Figma to Alex Rivera",
+    "created_at": "2026-11-26T15:31:10.490749",
+    "updated_at": "2026-11-26T15:31:10.507387"
+  },
+  {
+    "_id": "tx_a417fc78e81a",
+    "user_id": "student_alex",
+    "type": "admin_grant",
+    "amount": 2,
+    "balance_after": 6,
+    "description": "Admin Adjustment: E2E Test Merit Grant",
+    "created_at": "2026-11-26T15:31:10.645229",
+    "updated_at": "2026-11-26T15:31:10.645229"
+  }
+]

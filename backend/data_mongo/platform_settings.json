@@ -1,0 +1,13 @@
+[
+  {
+    "_id": "default_settings",
+    "platform_name": "Skill Chain",
+    "tagline": "Teach One Hour. Earn One Credit. Learn Any Skill.",
+    "starter_credits": 2,
+    "auto_approve_skills": false,
+    "credit_per_hour": 1,
+    "support_email": "support@skillchain.org",
+    "updated_at": "2026-11-26T10:14:53.246715",
+    "created_at": "2026-11-26T10:14:53.246715"
+  }
+]
